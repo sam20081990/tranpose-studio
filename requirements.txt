@@ -1,0 +1,11 @@
+# What TranPose Studio runs on. BUILD.bat and BUILD_macos.sh install these too.
+# Exact versions, because a newer one can break the app: with av 19, faster-whisper 1.2.1
+# can't make any transcript. After changing a version, make a real transcript before
+# releasing. These need Python 3.11 to 3.14.
+faster-whisper==1.2.1
+av==18.1.1
+ctranslate2==4.9.5
+onnxruntime==1.32.0
+tokenizers==0.23.3
+huggingface_hub==2.8.0
+tkinterdnd2==0.7.0
